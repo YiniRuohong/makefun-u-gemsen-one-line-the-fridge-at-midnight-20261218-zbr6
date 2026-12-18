@@ -1,0 +1,15 @@
+{
+  "name": "makefun-u-gemsen-one-line-the-fridge-at-midnight-20261218-zbr6",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One line about opening the fridge at midnight.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node selftest.ts"
+  }
+}

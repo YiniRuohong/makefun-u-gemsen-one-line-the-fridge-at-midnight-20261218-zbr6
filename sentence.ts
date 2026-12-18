@@ -1,0 +1,2 @@
+export const SENTENCE =
+  "The fridge light at midnight is a tiny spotlight, and there I am in my underwear performing hunger for an audience of pickles that has seen this act before and is not tipping.";
